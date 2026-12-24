@@ -1,6 +1,6 @@
 [project]
 name = "payzu_pix"
-version = "4.2.0"
+version = "4.3.0"
 description = "PayZu Pix API"
 authors = [
   {name = "Suporte PayZu",email = "team@openapitools.org"},
@@ -25,7 +25,6 @@ requires-poetry = ">=2.0"
 [tool.poetry.group.dev.dependencies]
 pytest = ">= 9.0.3"
 pytest-cov = ">= 2.8.1"
-tox = ">= 3.9.0"
 flake8 = ">= 4.0.0"
 types-python-dateutil = ">= 2.8.19.14"
 mypy = ">= 1.5"
