@@ -215,7 +215,7 @@ with payzu_pix.ApiClient(configuration) as api_client:
     sort_by = createdAt # str | Campo de ordenação. (optional) (default to createdAt)
     sort_direction = desc # str | Direção da ordenação. (optional) (default to desc)
     id = 'cm3w7l9v20001q8f2u6c1y4be' # str | Filtra por ID de callback (optional)
-    url = 'https://webhook.cool/' # str | Filtra por callback URL (optional)
+    url = 'https://seu-sistema.example.com/webhooks/pix' # str | Filtra por callback URL (optional)
     status = 200 # int | Status HTTP devolvido pelo seu endpoint. (optional)
     transaction_id = 'PAYZU20260814T6NX1CV9MK000000' # str | ID da transação. (optional)
     has_error = true # bool | Filtra callbacks que apresentaram erro (optional)

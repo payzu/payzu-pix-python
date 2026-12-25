@@ -24,6 +24,10 @@ Evento que dispara o webhook. O cadastro aceita `TRANSACTION_SUSPECTED_FRAUD` e 
 
 * `INFRACTION_CHANGED` (value: `'INFRACTION_CHANGED'`)
 
+* `WITHDRAW_BATCH_ITEM_REFUSED` (value: `'WITHDRAW_BATCH_ITEM_REFUSED'`)
+
+* `WITHDRAW_BATCH_FINISHED` (value: `'WITHDRAW_BATCH_FINISHED'`)
+
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
 
 
