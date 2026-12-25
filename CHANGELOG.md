@@ -1,5 +1,12 @@
 # Changelog
 
+## 4.4.2
+
+### Correção
+
+- As datas vão no formato ISO 8601, como `2026-12-01T00:00:00-03:00`. Antes, os filtros de data em Python e em Ruby, e as datas no corpo do pedido em Ruby, saíam em outro formato, que o sandbox recusava.
+- A opção `datetime_format` da configuração deixa de valer nos filtros de data.
+
 ## 4.4.1
 
 - Sem mudança nesta linguagem.

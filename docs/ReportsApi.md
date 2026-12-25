@@ -323,7 +323,7 @@ with payzu_pix.ApiClient(configuration) as api_client:
     # Create an instance of the API class
     api_instance = payzu_pix.ReportsApi(api_client)
     status = 'PENDING' # str | Status do depósito, vários separados por vírgula.  `PENDING` `APPROVED` `REJECTED` `EXPIRED` `COMPLETED` (optional)
-    document = '12345678901' # str | CPF ou CNPJ (14 caracteres, numérico ou alfanumérico com letras maiúsculas), sem máscara, de quem pagou ou recebeu. Compara o valor exato. (optional)
+    document = '12345678909' # str | CPF ou CNPJ (14 caracteres, numérico ou alfanumérico com letras maiúsculas), sem máscara, de quem pagou ou recebeu. Compara o valor exato. (optional)
     name = 'John Doe' # str | Nome do pagador ou recebedor. (optional)
     end_to_end_id = 'E00000000202508172159kZ8dQ2mNb1x' # str | ID end-to-end do Pix. (optional)
     amount_min = 10.9 # float | Valor mínimo. (optional)
@@ -761,7 +761,7 @@ with payzu_pix.ApiClient(configuration) as api_client:
     type = 'DEPOSIT' # str | Tipo da transação. Aceita CSV: DEPOSIT,WITHDRAW,COMMISSION,LIQUIDATION,ADJUSTMENT. (optional)
     method = 'PIX' # str | Trilho da transação, vários separados por vírgula.  `PIX` `INTERNAL_TRANSFER` `BANK_SLIP` `TED` (optional)
     amount = 15000 # float | Filtro por valor. Mínimo 0.01. (optional)
-    document = '12345678901' # str | CPF ou CNPJ (14 caracteres, numérico ou alfanumérico com letras maiúsculas), sem máscara, de quem pagou ou recebeu. Compara o valor exato. (optional)
+    document = '12345678909' # str | CPF ou CNPJ (14 caracteres, numérico ou alfanumérico com letras maiúsculas), sem máscara, de quem pagou ou recebeu. Compara o valor exato. (optional)
     name = 'Alice' # str | Filtro por nome. (optional)
     end_to_end_id = 'E00000000202508172159kZ8dQ2mNb1x' # str | ID end-to-end do Pix. (optional)
     sort_by = createdAt # str | Campo pelo qual ordenar (optional) (default to createdAt)

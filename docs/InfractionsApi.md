@@ -58,7 +58,7 @@ with payzu_pix.ApiClient(configuration) as api_client:
     amount_max = 500 # float | Valor máximo. (optional)
     analysis_result = 'AGREED' # str | AnalysisResult separados por vírgula: AGREED, DISAGREED. (optional)
     reported_by = 'DEBITED_PARTICIPANT' # str | Quem abriu a infração, vários separados por vírgula.  `DEBITED_PARTICIPANT` `CREDITED_PARTICIPANT` (optional)
-    participant_document = '12345678901' # str | CPF ou CNPJ do participante. (optional)
+    participant_document = '12345678909' # str | CPF ou CNPJ do participante. (optional)
     participant_name = 'John Doe' # str | Nome do participante. (optional)
     sort_by = createdAt # str | Campo de ordenação. (optional) (default to createdAt)
     sort_direction = desc # str | Direção da ordenação. (optional) (default to desc)

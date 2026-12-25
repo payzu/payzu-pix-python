@@ -633,9 +633,7 @@ class InfractionsApi:
                 _query_params.append(
                     (
                         'reportedAtFrom',
-                        reported_at_from.strftime(
-                            self.api_client.configuration.datetime_format
-                        )
+                        reported_at_from.isoformat()
                     )
                 )
             else:
@@ -646,9 +644,7 @@ class InfractionsApi:
                 _query_params.append(
                     (
                         'reportedAtTo',
-                        reported_at_to.strftime(
-                            self.api_client.configuration.datetime_format
-                        )
+                        reported_at_to.isoformat()
                     )
                 )
             else:
@@ -659,9 +655,7 @@ class InfractionsApi:
                 _query_params.append(
                     (
                         'createdAtFrom',
-                        created_at_from.strftime(
-                            self.api_client.configuration.datetime_format
-                        )
+                        created_at_from.isoformat()
                     )
                 )
             else:
@@ -672,9 +666,7 @@ class InfractionsApi:
                 _query_params.append(
                     (
                         'createdAtTo',
-                        created_at_to.strftime(
-                            self.api_client.configuration.datetime_format
-                        )
+                        created_at_to.isoformat()
                     )
                 )
             else:
@@ -685,9 +677,7 @@ class InfractionsApi:
                 _query_params.append(
                     (
                         'expiresAtFrom',
-                        expires_at_from.strftime(
-                            self.api_client.configuration.datetime_format
-                        )
+                        expires_at_from.isoformat()
                     )
                 )
             else:
@@ -698,9 +688,7 @@ class InfractionsApi:
                 _query_params.append(
                     (
                         'expiresAtTo',
-                        expires_at_to.strftime(
-                            self.api_client.configuration.datetime_format
-                        )
+                        expires_at_to.isoformat()
                     )
                 )
             else:
@@ -711,9 +699,7 @@ class InfractionsApi:
                 _query_params.append(
                     (
                         'updatedAtFrom',
-                        updated_at_from.strftime(
-                            self.api_client.configuration.datetime_format
-                        )
+                        updated_at_from.isoformat()
                     )
                 )
             else:
@@ -724,9 +710,7 @@ class InfractionsApi:
                 _query_params.append(
                     (
                         'updatedAtTo',
-                        updated_at_to.strftime(
-                            self.api_client.configuration.datetime_format
-                        )
+                        updated_at_to.isoformat()
                     )
                 )
             else:

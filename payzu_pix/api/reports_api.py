@@ -979,9 +979,7 @@ class ReportsApi:
                 _query_params.append(
                     (
                         'createdAtFrom',
-                        created_at_from.strftime(
-                            self.api_client.configuration.datetime_format
-                        )
+                        created_at_from.isoformat()
                     )
                 )
             else:
@@ -992,9 +990,7 @@ class ReportsApi:
                 _query_params.append(
                     (
                         'createdAtTo',
-                        created_at_to.strftime(
-                            self.api_client.configuration.datetime_format
-                        )
+                        created_at_to.isoformat()
                     )
                 )
             else:
@@ -1454,9 +1450,7 @@ class ReportsApi:
                 _query_params.append(
                     (
                         'createdAtFrom',
-                        created_at_from.strftime(
-                            self.api_client.configuration.datetime_format
-                        )
+                        created_at_from.isoformat()
                     )
                 )
             else:
@@ -1467,9 +1461,7 @@ class ReportsApi:
                 _query_params.append(
                     (
                         'createdAtTo',
-                        created_at_to.strftime(
-                            self.api_client.configuration.datetime_format
-                        )
+                        created_at_to.isoformat()
                     )
                 )
             else:
@@ -2338,9 +2330,7 @@ class ReportsApi:
                 _query_params.append(
                     (
                         'dateFrom',
-                        date_from.strftime(
-                            self.api_client.configuration.datetime_format
-                        )
+                        date_from.isoformat()
                     )
                 )
             else:
@@ -2351,9 +2341,7 @@ class ReportsApi:
                 _query_params.append(
                     (
                         'dateTo',
-                        date_to.strftime(
-                            self.api_client.configuration.datetime_format
-                        )
+                        date_to.isoformat()
                     )
                 )
             else:
@@ -3118,9 +3106,7 @@ class ReportsApi:
                 _query_params.append(
                     (
                         'dateFrom',
-                        date_from.strftime(
-                            self.api_client.configuration.datetime_format
-                        )
+                        date_from.isoformat()
                     )
                 )
             else:
@@ -3131,9 +3117,7 @@ class ReportsApi:
                 _query_params.append(
                     (
                         'dateTo',
-                        date_to.strftime(
-                            self.api_client.configuration.datetime_format
-                        )
+                        date_to.isoformat()
                     )
                 )
             else:
@@ -3588,9 +3572,7 @@ class ReportsApi:
                 _query_params.append(
                     (
                         'createdAtFrom',
-                        created_at_from.strftime(
-                            self.api_client.configuration.datetime_format
-                        )
+                        created_at_from.isoformat()
                     )
                 )
             else:
@@ -3601,9 +3583,7 @@ class ReportsApi:
                 _query_params.append(
                     (
                         'createdAtTo',
-                        created_at_to.strftime(
-                            self.api_client.configuration.datetime_format
-                        )
+                        created_at_to.isoformat()
                     )
                 )
             else:
@@ -3614,9 +3594,7 @@ class ReportsApi:
                 _query_params.append(
                     (
                         'updatedAtFrom',
-                        updated_at_from.strftime(
-                            self.api_client.configuration.datetime_format
-                        )
+                        updated_at_from.isoformat()
                     )
                 )
             else:
@@ -3627,9 +3605,7 @@ class ReportsApi:
                 _query_params.append(
                     (
                         'updatedAtTo',
-                        updated_at_to.strftime(
-                            self.api_client.configuration.datetime_format
-                        )
+                        updated_at_to.isoformat()
                     )
                 )
             else:

@@ -1001,9 +1001,7 @@ class CallbacksApi:
                 _query_params.append(
                     (
                         'createdAtFrom',
-                        created_at_from.strftime(
-                            self.api_client.configuration.datetime_format
-                        )
+                        created_at_from.isoformat()
                     )
                 )
             else:
@@ -1014,9 +1012,7 @@ class CallbacksApi:
                 _query_params.append(
                     (
                         'createdAtTo',
-                        created_at_to.strftime(
-                            self.api_client.configuration.datetime_format
-                        )
+                        created_at_to.isoformat()
                     )
                 )
             else:

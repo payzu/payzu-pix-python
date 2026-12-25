@@ -328,9 +328,7 @@ class AllowlistApi:
                 _query_params.append(
                     (
                         'from',
-                        var_from.strftime(
-                            self.api_client.configuration.datetime_format
-                        )
+                        var_from.isoformat()
                     )
                 )
             else:
@@ -341,9 +339,7 @@ class AllowlistApi:
                 _query_params.append(
                     (
                         'to',
-                        to.strftime(
-                            self.api_client.configuration.datetime_format
-                        )
+                        to.isoformat()
                     )
                 )
             else:
@@ -686,9 +682,7 @@ class AllowlistApi:
                 _query_params.append(
                     (
                         'from',
-                        var_from.strftime(
-                            self.api_client.configuration.datetime_format
-                        )
+                        var_from.isoformat()
                     )
                 )
             else:
@@ -699,9 +693,7 @@ class AllowlistApi:
                 _query_params.append(
                     (
                         'to',
-                        to.strftime(
-                            self.api_client.configuration.datetime_format
-                        )
+                        to.isoformat()
                     )
                 )
             else:
